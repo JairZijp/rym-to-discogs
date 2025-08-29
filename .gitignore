@@ -1,0 +1,5 @@
+.DS_Store
+.env
+node_modules
+rym_export.csv
+extract_not_found.js
